@@ -1,0 +1,13 @@
+Month,Days in Month,Seasonal ADR USD,Occupancy %,Booked Nights,Gross Revenue USD,Variable Cleaning & Channel Costs USD,Net Monthly Revenue USD,Notes
+January (EXAMPLE),31,95,45,13.9,1325.25,260,1065.25,EXAMPLE: low season
+February (EXAMPLE),28,98,48,13.4,1317.12,255,1062.12,EXAMPLE: low season
+March (EXAMPLE),31,110,55,17.1,1875.50,310,1565.50,EXAMPLE: shoulder season
+April (EXAMPLE),30,125,64,19.2,2400.00,390,2010.00,EXAMPLE: shoulder season; holidays
+May (EXAMPLE),31,130,66,20.5,2659.80,410,2249.80,EXAMPLE
+June (EXAMPLE),30,150,74,22.2,3330.00,500,2830.00,EXAMPLE: start of peak season
+July (EXAMPLE),31,175,86,26.7,4665.50,640,4025.50,EXAMPLE: peak season
+August (EXAMPLE),31,180,88,27.3,4910.40,680,4230.40,EXAMPLE: peak season
+September (EXAMPLE),30,140,70,21.0,2940.00,460,2480.00,EXAMPLE: shoulder season
+October (EXAMPLE),31,120,60,18.6,2232.00,360,1872.00,EXAMPLE
+November (EXAMPLE),30,100,50,15.0,1500.00,280,1220.00,EXAMPLE: low season
+December (EXAMPLE),31,145,72,22.3,3236.40,490,2746.40,EXAMPLE: holiday peak
