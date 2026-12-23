@@ -113,6 +113,6 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 <sub>
 
-**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com): the paid [Short-Term Rental & Property Yield ROI Toolkit](https://rusticridge.gumroad.com/l/real-estate-str-roi-toolkit/LAUNCH25), also available on [Payhip](https://payhip.com/b/nyV5e), [Ko-fi](https://ko-fi.com/s/43557bdd4e) and [Fourthwall](https://rustic-ridge-shop.fourthwall.com/products/real-estate-str-roi-toolkit). Use code `LAUNCH25` for 25% off on Gumroad.
+**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=str-property-yield-roi-kit): the paid [Short-Term Rental & Property Yield ROI Toolkit](https://rusticridge.gumroad.com/l/real-estate-str-roi-toolkit/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=str-property-yield-roi-kit), also available on [Payhip](https://payhip.com/b/nyV5e?utm_source=github&utm_medium=readme&utm_campaign=str-property-yield-roi-kit), [Ko-fi](https://ko-fi.com/s/43557bdd4e?utm_source=github&utm_medium=readme&utm_campaign=str-property-yield-roi-kit) and [Fourthwall](https://rustic-ridge-shop.fourthwall.com/products/real-estate-str-roi-toolkit?utm_source=github&utm_medium=readme&utm_campaign=str-property-yield-roi-kit). Use code `LAUNCH25` for 25% off on Gumroad.
 
 </sub>
